@@ -1,0 +1,4 @@
+services:
+  app:
+    image: alpine:latest
+    command: ["sh", "-c", "mkdir -p /usr/src/app && echo 'started' >> /usr/src/app/logs.txt && sleep 3600"]
