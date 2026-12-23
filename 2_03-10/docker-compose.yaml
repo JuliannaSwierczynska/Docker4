@@ -4,3 +4,8 @@ services:
     command: ["server"]
     ports:
       - "8080:8080"
+  frontend:
+    image: devopsdockeruh/simple-web-service
+    command: ["server"]
+    ports:
+      - "5000:5000"
