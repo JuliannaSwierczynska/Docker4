@@ -12,8 +12,7 @@ services:
       - ./database:/var/lib/postgresql/data
 
   backend:
-    image: devopsdockeruh/simple-web-service
-    command: ["server"]
+    build: ../example-app/backend
     environment:
       REDIS_HOST: redis
       POSTGRES_HOST: db
@@ -25,8 +24,7 @@ services:
       - db
 
   frontend:
-    image: devopsdockeruh/simple-web-service
-    command: ["server"]
+    build: ../example-app/frontend
     depends_on:
       - backend
 
