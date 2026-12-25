@@ -9,6 +9,7 @@ services:
       POSTGRES_PASSWORD: password
       POSTGRES_DB: postgres
       POSTGRES_DATABASE: postgres
+      REQUEST_ORIGIN: http://localhost:8000
     volumes:
       - ./database:/var/lib/postgresql/data
     healthcheck:
