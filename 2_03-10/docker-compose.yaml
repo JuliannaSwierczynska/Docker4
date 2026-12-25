@@ -9,7 +9,6 @@ services:
       POSTGRES_PASSWORD: password
       POSTGRES_DB: postgres
       POSTGRES_DATABASE: postgres
-      REQUEST_ORIGIN: http://localhost:8000
     volumes:
       - ./database:/var/lib/postgresql/data
     healthcheck:
@@ -21,6 +20,7 @@ services:
   backend:
     build: ../example-app/backend
     environment:
+      REQUEST_ORIGIN: http://localhost:8000
       REDIS_HOST: redis
       POSTGRES_HOST: db
       POSTGRES_USER: postgres
